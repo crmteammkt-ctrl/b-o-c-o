@@ -1102,12 +1102,12 @@ else:
                     ]
 
                     cp_top = sold.sort_values(
-                        "Tổng_Net",
+                        "Số_đơn_hàng",
                         ascending=False
                     ).head(10)
 
                     cp_bottom = sold.sort_values(
-                        "Tổng_Net",
+                        "Số_đơn_hàng",
                         ascending=True
                     ).head(10)
 
