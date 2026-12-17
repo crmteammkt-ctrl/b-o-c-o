@@ -887,7 +887,7 @@ else:
         # =====================================================
         # 2. TOP 10 THEO DOANH THU
         # =====================================================
-        top10 = s_view.sort_values(
+        all_stores = s_view.sort_values(
             "Tổng_Net",
             ascending=False
         ).head(10).copy()
@@ -897,7 +897,7 @@ else:
             expanded=False,
         ):
             st.dataframe(
-                _fmt_store(top10),
+                _fmt_store(all_stores),
                 use_container_width=True,
                 hide_index=True,
             )
