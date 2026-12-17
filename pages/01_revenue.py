@@ -890,7 +890,7 @@ else:
         all_stores = s_view.sort_values(
             "Tổng_Net",
             ascending=False
-        ).head(10).copy()
+        ).copy()
 
         with st.expander(
             "🏆 TOP 10 ĐIỂM MUA HÀNG — THEO DOANH THU",
